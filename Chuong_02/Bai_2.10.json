@@ -1,0 +1,16 @@
+{
+    "Ten_cong_ty": "Công ty TNHH Đất Việt",
+    "Dia_chi": "abc Giải Phóng, Hà Nội.",
+    "Nhan_vien": [
+        {"Ten": "NV A", "Don_vi": "Đơn vị A1"},
+        {"Ten": "NV B", "Don_vi": "Đơn vị A2"},
+        {"Ten": "NV C", "Don_vi": "Đơn vị A1"},
+        {"Ten": "NV D", "Don_vi": "Đơn vị A3"},
+        {"Ten": "NV E", "Don_vi": "Đơn vị A2"},
+        {"Ten": "NV F", "Don_vi": "Đơn vị A4"},
+        {"Ten": "NV G", "Don_vi": "Đơn vị A1"},
+        {"Ten": "NV H", "Don_vi": "Đơn vị A4"},
+        {"Ten": "NV I", "Don_vi": "Đơn vị A3"},
+        {"Ten": "NV K", "Don_vi": "Đơn vị A4"}
+    ]
+}

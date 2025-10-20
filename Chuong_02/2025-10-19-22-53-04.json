@@ -1,0 +1,14 @@
+[
+    {
+        "ma_gd": "GD001",
+        "tai_san": "Tien",
+        "gia_tri": 500000.0,
+        "ngay_nhap": "2025-10-19"
+    },
+    {
+        "ma_gd": "GD002",
+        "tai_san": "Vang",
+        "gia_tri": 3.6,
+        "ngay_nhap": "2025-10-19"
+    }
+]
